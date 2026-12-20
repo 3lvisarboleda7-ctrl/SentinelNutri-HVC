@@ -33,7 +33,7 @@ Este archivo es leído automáticamente por Antigravity en cada sesión y turno 
 - `docs/GUIA_PASO_A_PASO_EQUIPO1_Y_EQUIPO2.md`: Guía operativa con enlaces directos a Google Colab y comandos para Equipo 2.
 - `docs/arquitectura_sentinelnutri_hvc.html` y `docs/figures/arquitectura_sentinelnutri_hvc*.png`: Diagrama dual de arquitectura generado con `stack-diagram` (claro/oscuro).
 - `entregables/articulo/SentinelNutri_HVC_Articulo_APA_7.{docx,pdf}` y `entregables/fuentes/`: Artículo técnico actualizado en APA 7 (`49` pp., `17` figuras) con arquitectura, las 6 vistas en vivo del Dashboard explicadas (Inicio + Salas 1–5), reentrenamiento MLOps en vivo, modelo axiológico de Parra Luna y capturas en vivo de Telegram.
-- `entregables/sala6/`: Sala 6 en APA 7: `SentinelNutri_HVC_Sala6_Casos_de_Uso_E2E_APA7.{docx,pdf}` (4 casos de uso end-to-end con capturas, 24 pp.) y `SentinelNutri_HVC_Sala6_Informe_Tecnico_APA7.{docx,pdf}` (informe técnico, 14 pp.).
+- `entregables/sala6/`: Sala 6 en APA 7: `SentinelNutri_HVC_Sala6_Casos_de_Uso_E2E_APA7.{docx,pdf}` (4 casos de uso end-to-end con capturas, 24 pp.) y `SentinelNutri_HVC_Sala6_Informe_Tecnico_APA7.{docx,pdf}` (informe técnico, 14 pp.) y `SentinelNutri_HVC_Sala6_Presentacion.pptx` (15 diapositivas 16:9 con capturas, gráfico nativo y notas del orador).
 - `entregables/presentacion/Guion_Exposicion_15min_SentinelNutri_HVC.docx` y `SentinelNutri_HVC_Presentacion_MSV.pptx`: Guión maestro cronometrado de 15 min dividido en 4 expositores (`1. Steven`, `2. Gary`, `3. Elvis` [técnico + mini demo en vivo], `4. Valentino`) y presentación PowerPoint (`17` diapositivas 16:9, gráficos nativos editables, esquemas vectoriales, imágenes en vivo y `139` animaciones nativas verificadas por PowerPoint COM).
 
 ---
