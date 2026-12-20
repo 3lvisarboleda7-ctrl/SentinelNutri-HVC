@@ -186,4 +186,4 @@
 
 - [x] Equipo 3 · Ensayo local con 63 productos y escenario pendiente con 62.
 - [x] Equipo 2 · Simulación integral en n8n con `llama3.2` (2026-12-20): `validated`, 63/63 productos, consenso en la ronda 2. Se detuvo en `revision::1` porque el modelo copiaba el grafo; se corrigió en el PR #4 (`f1f570b`) y se reanudó sin perder avance.
-- [ ] Equipo 2 · Activar la Sala 6 en el stack en vivo.
+- [x] Equipo 2 · Sala 6 publicada para la entrega desde el entorno del Equipo 3: enlace temporal `trycloudflare.com` de solo lectura (contenedores `sentinelnutri_eq3_sala6_proxy` con `C:\SentinelNutri\ssd\sala6_proxy\default.conf` y `sentinelnutri_eq3_sala6_tunnel`), sin contraseña, y botón «Sala 6 · SSDM Agéntico» en el Dashboard en vivo mediante `SSDM_PUBLIC_URL`. Si cambia el enlace, actualizar `SSDM_PUBLIC_URL` en `config/.env.equipo2`, reconstruir `dashboard` y corregir el Word de enlaces.
