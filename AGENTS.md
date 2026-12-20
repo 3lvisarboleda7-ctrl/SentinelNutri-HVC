@@ -189,7 +189,7 @@ Generados automáticamente por [`src/sentinelnutri/application/export_artifacts_
 - [x] Credenciales configuradas en vivo (`GEMINI_API_KEY`, `TELEGRAM_BOT_TOKEN` y `CLOUDFLARE_TUNNEL_TOKEN`).
 - [x] Túnel Nombrado Cloudflare `sentinelnutri-hvc-equipo2` (`7fc719f5-cd65-454f-a9d8-317269c7ebb5`, `remote_config: true`) creado en la cuenta `3lvisarboleda7@gmail.com` y conectado en estado `healthy` (4 conexiones QUIC en `sentinelnutri_cloudflare_tunnel`).
 - [ ] Migrar el stack completo a **Oracle Cloud Always Free** (VM ARM Ampere A1, 4 OCPU / 24 GB) con subdominios gratuitos **DuckDNS** + HTTPS, para que dashboard y `n8n` tengan enlace fijo aunque el Equipo 2 esté apagado (el Equipo 2 pasaría a respaldo). En preparación: creación de cuenta Oracle y reserva de subdominios por el usuario.
-- [ ] Captura del Dashboard rediseñado en la presentación (el artículo APA 7 ya se actualizó el 2026-12-20, `650258d`).
+- [x] Capturas del Dashboard rediseñado en el artículo APA 7 y la presentación (2026-12-20).
 - [ ] Agregar un dominio propio (zona DNS) en Cloudflare para asociar el Public Hostname permanente (CNAME hacia `7fc719f5-cd65-454f-a9d8-317269c7ebb5.cfargotunnel.com` -> `http://n8n:5678`); mientras tanto `sentinelnutri_quick_tunnel` mantiene activos los webhooks HTTPS HITL.
 
 ---
