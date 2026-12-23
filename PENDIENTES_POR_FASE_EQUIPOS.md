@@ -168,6 +168,8 @@
 - [x] Documentar los 6 casos de uso E2E en un informe APA 7 con capturas en vivo (`entregables/casos_uso/`, `Equipo 2`, 2026-12-18), verificar en vivo ambas ramas HITL desde Telegram (aprobación: alertas `37`/`38`; rechazo: alerta `39`) y corregir los mensajes de Telegram (DCI actual tomada de la predicción, escape de Markdown, HTML en `n8n`, nodos de modelo renombrados).
 - [x] Preparar el documento de enlaces de acceso para el profesor (`entregables/SentinelNutri_HVC_Enlaces_de_Acceso.docx`).
 - [x] Rediseñar la UX/UI del Dashboard Streamlit (`Equipo 2`, 2026-12-18, `6e0a68e`): página de Inicio, navegación `st.navigation`, gráficos Plotly accesibles, tarjetas KPI simétricas, diseño responsive (móvil/tablet/escritorio), logo SVG y curva ROC real; contenedor reconstruido y verificado en vivo.
+- [x] Preparar la exposición de 7 minutos sin la Sala 6 (`Equipo 2`, 2026-12-23): caso Santa Ana, 9 diapositivas con capturas actuales, demostración en vivo del Dashboard y de `n8n`, y guion en Word y PDF para 4 expositores (`entregables/presentacion/`).
+- [ ] Ensayar la exposición de 7 minutos con cronómetro y ajustar el reparto si algún tramo se alarga.
 
 
 ## Sala 6 SSDM y CATWOE
